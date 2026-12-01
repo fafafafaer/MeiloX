@@ -116,8 +116,8 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         manifestPlaceholders["mei_build_id"] =
             "number=$buildNumber;sha=$buildCommitSha;dirty=$buildSourceDirty;ci=$ciRunNumber.$ciRunAttempt"
-        manifestPlaceholders["superlyricapi_version_name"] = "3.4"
-        manifestPlaceholders["superlyricapi_version_code"] = "34"
+        manifestPlaceholders["superlyricapi_version_name"] = "4.0"
+        manifestPlaceholders["superlyricapi_version_code"] = "40"
         ndk {
             //noinspection ChromeOsAbiSupport
             abiFilters += "arm64-v8a"
